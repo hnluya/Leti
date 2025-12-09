@@ -4,18 +4,20 @@ class TreeNode:
     self.left = left
     self.right = right
 
-x = TreeNode(15)
-x.left = TreeNode(10)
-x.right = TreeNode(20)
+x = TreeNode(20)
+x.left = TreeNode(15)
+x.right = TreeNode(24)
 x.left.left = TreeNode(8)
-x.left.right = TreeNode(12)
+x.left.right = TreeNode(9)
 x.right.left = TreeNode(16)
 x.right.right = TreeNode(25)
 
-def suka(root):
+def s(root):
     if root is not None:
-        root.left , root.right = suka(root.right) , suka(root.left)
+        root.left , root.right = s(root.right) , s(root.left)
     return root
+
+
 
 
 
