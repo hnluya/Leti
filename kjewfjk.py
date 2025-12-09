@@ -12,17 +12,13 @@ x.left.right = TreeNode(9)
 x.right.left = TreeNode(16)
 x.right.right = TreeNode(25)
 
-def s(root):
+def s1(root):
     if root is not None:
-        root.left , root.right = s(root.right) , s(root.left)
+        root.left , root.right = s1(root.right) , s1(root.left)
     return root
 
 
-
-
-
-
-y=x.left.left
+y=x.left.right
 
 def print_tree(root, level=0, prefix="Root: "):
   if root is not None:
