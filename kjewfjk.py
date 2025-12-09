@@ -4,9 +4,9 @@ class TreeNode:
     self.left = left
     self.right = right
 
-x = TreeNode(20)
-x.left = TreeNode(15)
-x.right = TreeNode(24)
+x = TreeNode(21)
+x.left = TreeNode(13)
+x.right = TreeNode(21)
 x.left.left = TreeNode(8)
 x.left.right = TreeNode(9)
 x.right.left = TreeNode(16)
